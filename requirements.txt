@@ -1,0 +1,16 @@
+# Environment inventory recorded from the author's Python 3.11.8 environment.
+# CPU build; install using the official PyTorch CPU wheel index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core deep-learning framework
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+
+# Directly imported third-party packages in the curated scripts
+numpy==2.4.4
+scikit-learn==1.8.0
+scipy==1.17.1
+pandas==3.0.2
+Pillow==12.2.0
+matplotlib==3.10.9
+ImageHash==4.3.2

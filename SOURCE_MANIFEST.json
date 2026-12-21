@@ -1,0 +1,179 @@
+{
+  "note": "SHA-256 hashes and byte sizes identify the curated repository source files as packaged in this release candidate. Path portability and documentation edits are included in these hashes.",
+  "files": [
+    {
+      "repository_path": "models/plant_cnnv2.py",
+      "candidate_source_path": "models/plant_cnnv2.py",
+      "sha256": "f0147abdf16f1d6f2e0f46fcad619677bdb0a1f6c1fdc6784e58395c017df4ab",
+      "bytes": 4085
+    },
+    {
+      "repository_path": "models/plant_cnn_relu.py",
+      "candidate_source_path": "revision_2026/03_architecture_ablation/models/plant_cnn_relu.py",
+      "sha256": "cd87d546b9950dbfd0a9a2f267b1bf127c7d1fcbd91933f7329209e1014f97ed",
+      "bytes": 4727
+    },
+    {
+      "repository_path": "train4v2_rerun_2026_08.py",
+      "candidate_source_path": "train4v2_rerun_2026_08.py",
+      "sha256": "b472ad882ec895a86c5278e5d79992f3855f95bfe5f1509dae6da43b5e2a6293",
+      "bytes": 23414
+    },
+    {
+      "repository_path": "final_independent_test.py",
+      "candidate_source_path": "final_independent_test.py",
+      "sha256": "2cb92017a157be4335d3c0ab879b9831b73500df9042e77f4583959adc14c95d",
+      "bytes": 34232
+    },
+    {
+      "repository_path": "revision_2026/03_architecture_ablation/train_relu_ablation.py",
+      "candidate_source_path": "revision_2026/03_architecture_ablation/train_relu_ablation.py",
+      "sha256": "242089b4f2ba3ed9c662b7270187d934004a35563a3954da3f05882faa23fe07",
+      "bytes": 21420
+    },
+    {
+      "repository_path": "revision_2026/04_multiseed/train_multiseed.py",
+      "candidate_source_path": "revision_2026/04_multiseed/train_multiseed.py",
+      "sha256": "7a766bc734457f6d08161b78b4df15ea41503c95a6a7e968ac859e19819c0060",
+      "bytes": 33907
+    },
+    {
+      "repository_path": "revision_2026/04_multiseed/evaluate_r4_seeds_test.py",
+      "candidate_source_path": "revision_2026/04_multiseed/evaluate_r4_seeds_test.py",
+      "sha256": "a9f5c62f73edf1b8bccc3137f6569cdd06bf83fb078a1a5cd77f9f1951f36e0d",
+      "bytes": 39820
+    },
+    {
+      "repository_path": "revision_2026/04_multiseed/generate_seed123_test_probabilities.py",
+      "candidate_source_path": "revision_2026/04_multiseed/generate_seed123_test_probabilities.py",
+      "sha256": "008ab9fc9321108fd2d0c5708414fc7a9088b1b10b26d1edc8b4abe214320e62",
+      "bytes": 15768
+    },
+    {
+      "repository_path": "revision_2026/04_multiseed/generate_seed2026_test_probabilities.py",
+      "candidate_source_path": "revision_2026/04_multiseed/generate_seed2026_test_probabilities.py",
+      "sha256": "adc0345fb21b83a0e70f3274397680aa52bbceae0f44c00653718c49dd4edb82",
+      "bytes": 22142
+    },
+    {
+      "repository_path": "revision_2026/02_baseline_profiling/baseline_profile.py",
+      "candidate_source_path": "revision_2026/02_baseline_profiling/baseline_profile.py",
+      "sha256": "a116105c5dfb82f290d550d8bc5bff5a6d715a396ba35acd6450f03718a0d718",
+      "bytes": 13980
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/train_efficient_b0.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/train_efficient_b0.py",
+      "sha256": "efc431df2bbe6f6a83b0b5d2a60f0fe01521d814a117595bbcc37425262e9a71",
+      "bytes": 22046
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/train_mobilenetv3_small.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/train_mobilenetv3_small.py",
+      "sha256": "6ebe47600fa3e5741d0385c6321864d5ecca199078d83cc534b8247e91688725",
+      "bytes": 25536
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/train_shufflenetv2.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/train_shufflenetv2.py",
+      "sha256": "db46f0a7177edbfaf0250b40f23adb374c6885df3c5ddb35683e105929c61e78",
+      "bytes": 22345
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/train_squeezenet.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/train_squeezenet.py",
+      "sha256": "7855cb753874883a7b310386e19053a83c18c359dc86f3205dcfca57fc5e5522",
+      "bytes": 18316
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/evaluate_efficientnet_b0_test.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/evaluate_efficientnet_b0_test.py",
+      "sha256": "da3cd294acf5d1cc626406b03c0b0af5fe3f72438311d1bf49deacc2625b3cd1",
+      "bytes": 23146
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/evaluate_mobilenetv3_small_test.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/evaluate_mobilenetv3_small_test.py",
+      "sha256": "63a10003569ed59dabc47a06785f8f30f45ab91751d3cf642e0c57b3a42be2e6",
+      "bytes": 26237
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/evaluate_shufflenetv2_test.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/evaluate_shufflenetv2_test.py",
+      "sha256": "867e24c494c87d058b156e0999846504913fab904e6092d43d8d412ec7cab8f9",
+      "bytes": 21011
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/evaluate_squeezenet_test.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/evaluate_squeezenet_test.py",
+      "sha256": "0ed67bfa74508e7e00f07e2b420c9c510bf54ea55a849b23f9fdef347add5443",
+      "bytes": 15388
+    },
+    {
+      "repository_path": "revision_2026/05_benchmarks/code/audit_r5_benchmarks_v3.py",
+      "candidate_source_path": "revision_2026/05_benchmarks/code/audit_r5_benchmarks_v3.py",
+      "sha256": "63ad00d6b4183d6fc3be8674859fb9e15c503581d5544e3f08554618d6f3ee65",
+      "bytes": 35265
+    },
+    {
+      "repository_path": "revision_2026/06_gradcam/code/generate_gradcam.py",
+      "candidate_source_path": "revision_2026/06_gradcam/code/generate_gradcam.py",
+      "sha256": "e1bafdd19ae94f83a1e9962119c33537392f8faf274d653b63bd6b6cf5c64633",
+      "bytes": 13415
+    },
+    {
+      "repository_path": "revision_2026/06_gradcam/code/audit_gradcam.py",
+      "candidate_source_path": "revision_2026/06_gradcam/code/audit_gradcam.py",
+      "sha256": "8e0430b6508877ced3e3e260ad839fe39ad235d1817a51de261025293ed37fdb",
+      "bytes": 26978
+    },
+    {
+      "repository_path": "revision_2026/07_statistics/code/r7_statistical_analysis.py",
+      "candidate_source_path": "revision_2026/07_statistics/code/r7_statistical_analysis.py",
+      "sha256": "b88bde66c62fb03630ca8328a77956a31d3c1ce94782fa9553ae64d7de9cf128",
+      "bytes": 23152
+    },
+    {
+      "repository_path": "revision_2026/07_statistics/code/audit_r7_statistics_v4.py",
+      "candidate_source_path": "revision_2026/07_statistics/code/audit_r7_statistics_v4.py",
+      "sha256": "0f981688022fb40d5650bd689f2c5fecf57021f2fe0d9de7858f8c6ce3df9779",
+      "bytes": 39328
+    },
+    {
+      "repository_path": "revision_2026/01_perceptual_duplicate_audit/perceptual_duplicate_audit.py",
+      "candidate_source_path": "revision_2026/01_perceptual_duplicate_audit/perceptual_duplicate_audit.py",
+      "sha256": "029c875203fc90b21825971effbc7b80a57c8449c1ff7f0548bb26e2cbfe4f8f",
+      "bytes": 14042
+    },
+    {
+      "repository_path": "revision_2026/01_perceptual_duplicate_audit/inspect_cross_partition_pair.py",
+      "candidate_source_path": "revision_2026/01_perceptual_duplicate_audit/inspect_cross_partition_pair.py",
+      "sha256": "6bd9424c5248a6579ed7478200028c8ceabe224de388d38f3693c30eebf2bbca",
+      "bytes": 9948
+    },
+    {
+      "repository_path": "audit_model_macs_flops.py",
+      "candidate_source_path": "audit_model_macs_flops.py",
+      "sha256": "66ba6f090f19dbd19b1c2b9236ca1088e8cbc64fe234851040080c24f58b9db5",
+      "bytes": 8908
+    },
+    {
+      "repository_path": "audit_maizeleafnet_baseline_profile.py",
+      "candidate_source_path": "audit_maizeleafnet_baseline_profile.py",
+      "sha256": "66bc5cbc16cee682fa5a3fb97c30b3003598df2a9c509ff3576d646ff603ff01",
+      "bytes": 4468
+    },
+    {
+      "repository_path": "audit_independent_test_metrics.py",
+      "candidate_source_path": "audit_independent_test_metrics.py",
+      "sha256": "3ed9ac651428c3d8ac50628193039fbf18fd4a1456d6d491d33d3d65efde1751",
+      "bytes": 5519
+    },
+    {
+      "repository_path": "audit_dataset_splits.py",
+      "candidate_source_path": "audit_dataset_splits.py",
+      "sha256": "c7c74da78fb50a5e61f3268618f284387c7677e8a395311aa6f1e1d5e15f1529",
+      "bytes": 5008
+    }
+  ]
+}
